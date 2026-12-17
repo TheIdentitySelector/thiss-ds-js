@@ -146,3 +146,9 @@ version 4.0.3
   assuming `node_modules/post-robot` next to the package. When thiss-ds is a dependency, npm hoists post-robot into
   the consuming project and the old path did not exist, so `npm install` of the consumer failed
   (thiss-js issue #322).
+
+version 4.0.4
+-------------
+
+* Same code as 4.0.3, without the three stray dependencies (`and`, `build`, `make`) that 4.0.3 declared by
+  mistake. They pulled about 170 packages into every consumer. Use 4.0.4; 4.0.3 is deprecated on npm.

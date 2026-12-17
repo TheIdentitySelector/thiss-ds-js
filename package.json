@@ -1,6 +1,6 @@
 {
   "name": "@theidentityselector/thiss-ds",
-  "version": "4.0.3",
+  "version": "4.0.4",
   "description": "A set of clients for the thiss.io service",
   "main": "dist/thiss-ds.js",
   "homepage": "https://thiss.io",
@@ -24,9 +24,6 @@
   "author": "Leif Johansson <leifj@sunet.se>",
   "license": "BSD-2-Clause",
   "dependencies": {
-    "and": "^0.0.3",
-    "build": "^0.1.4",
-    "make": "^0.8.1",
     "post-robot": "npm:@krakenjs/post-robot@11.0.0"
   },
   "devDependencies": {
