@@ -138,3 +138,11 @@ version 4.0.2
 * Export the bundled post-robot instance (`postRobot`), for integrations that subscribe to persistence service events
   such as `sa-checkbox-clicked`.
 * Documentation: pinned unpkg URL, versions to use and to avoid, release notes for 4.0.0 and 4.0.1.
+
+version 4.0.3
+-------------
+
+* `scripts/pin-post-robot-key.sh` (postinstall) finds the installed post-robot with `require.resolve` instead of
+  assuming `node_modules/post-robot` next to the package. When thiss-ds is a dependency, npm hoists post-robot into
+  the consuming project and the old path did not exist, so `npm install` of the consumer failed
+  (thiss-js issue #322).
